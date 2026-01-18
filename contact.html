@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BPS | Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div class="brand-text">
+          <strong>BEST PRECISION SOLUTION</strong>
+          <span>B2B Trading & Supply Chain Management</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="supplychain.html">Supply Chain</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn btn-primary" href="contact.html">Request a Quote</a>
+        <button class="btn menu-btn" id="menuBtn" type="button">☰</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="kicker">Contact • RFQ Ready</span>
+      <h1>Contact BPS Sales Team</h1>
+      <p class="muted">
+        ส่ง RFQ / Part list / Drawing หรือรายละเอียดงานจัดซื้อ เพื่อให้ทีมงานประเมินราคาและ Lead time ได้รวดเร็ว
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Send Inquiry</h2>
+          <p>กรอกข้อมูลให้ครบ ระบบจะตรวจสอบเบื้องต้นก่อนส่ง</p>
+        </div>
+      </div>
+
+      <div class="contact-wrap">
+        <!-- Form -->
+        <form id="contactForm" novalidate>
+          <div class="row">
+            <div class="form-group">
+              <label for="name">ชื่อผู้ติดต่อ (Name) *</label>
+              <input id="name" name="name" type="text" placeholder="เช่น Boss Bell" required minlength="2" />
+            </div>
+            <div class="form-group">
+              <label for="email">อีเมล (Email) *</label>
+              <input id="email" name="email" type="email" placeholder="name@company.com" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="form-group">
+              <label for="company">บริษัท (Company) *</label>
+              <input id="company" name="company" type="text" placeholder="ชื่อบริษัทของคุณ" required minlength="2" />
+            </div>
+            <div class="form-group">
+              <label for="topic">หัวข้อ (Topic) *</label>
+              <select id="topic" name="topic" required>
+                <option value="" selected disabled>เลือกหัวข้อ</option>
+                <option>RFQ / Quotation Request</option>
+                <option>Precision Parts Procurement</option>
+                <option>Requirement Product (Custom)</option>
+                <option>Supply Chain Management</option>
+                <option>Quality Control / Inspection</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">รายละเอียด (Message) *</label>
+            <textarea id="message" name="message" placeholder="กรอกสเปค, จำนวน, ปลายทางจัดส่ง, Incoterms, วันที่ต้องการ..." required minlength="10"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <span class="hint">* Required fields</span>
+          </div>
+
+          <p class="hint" style="margin:12px 0 0;">
+            แนะนำ: แนบ <strong>Part Number / Drawing / Quantity / Delivery location</strong> เพื่อเสนอราคาไวขึ้น
+          </p>
+        </form>
+
+        <!-- Contacts -->
+        <aside class="contact-card">
+          <h3>Direct Contacts (BPS)</h3>
+          <p class="muted" style="margin:0;">
+            Address: 187/80 Moo 4, Bang Phli, Samut Prakan, Thailand
+          </p>
+
+          <div class="people">
+            <div class="person">
+              <strong>Nattaporn Posri</strong>
+              <span>Commercial Director</span>
+              <span>Phone: +66 83038 5335</span>
+              <a href="mailto:Supplychain.bps@gmail.com">Supplychain.bps@gmail.com</a>
+            </div>
+
+            <div class="person">
+              <strong>Thanakit Awirutsuwan</strong>
+              <span>Sales Director</span>
+              <span>Phone: +66 81918 6099</span>
+              <a href="mailto:Thanakita.bps@gmail.com">Thanakita.bps@gmail.com</a>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;">
+            <a class="btn" style="width:100%;" href="services.html">View Services</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>BEST PRECISION SOLUTION CO., LTD. (BPS)</h4>
+        <p>Precision parts procurement • Requirement products • Supply chain management • QC inspection • After-sales service</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="services.html">Services</a>
+          <a href="products.html">Products</a>
+          <a href="supplychain.html">Supply Chain</a>
+        </div>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <div class="footer-links">
+          <a href="#">LinkedIn</a>
+          <a href="#">Facebook</a>
+          <a href="#">LINE Official</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© <span id="year"></span> BPS. All rights reserved.</span>
+      <span>Bang Phli, Samut Prakan • Thailand</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
